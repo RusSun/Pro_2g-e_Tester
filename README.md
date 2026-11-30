@@ -4,10 +4,16 @@ November 27, 2026, Friday. Free swimming.
 
 Allow me to introduce myself, my name is Ruslan. My nickname is RusSun.
 
-The editor is old (new), plus a tester for testing this editor. The author of the “source code” is another person: Flenov Mikhail Evgenievich, “The Delphi Bible” BHV‑Petersburg, 2007 Page 834. Test Editor. Chapter 25, as well as a tester to use these tests. In turn, I asked for permission to publish the editor and tester with my changes.
+The editor is old (new), plus a tester for testing this editor. The author of the “source code” is another person: Flenov Mikhail Evgenievich, 
+“The Delphi Bible” BHV‑Petersburg, 2007 Page 834. Test Editor. Chapter 25, as well as a tester to use these tests. 
+In turn, I asked for permission to publish the editor and tester with my changes.
 #Description of the book, if anyone is interested, below is one paragraph.
 
-The purpose of his book is to teach the reader how to build program logic and algorithms for various calculations. Knowing how to program is not enough; you also need to know how to apply the knowledge you’ve gained in practice. To achieve this, the logic behind the execution of each section of the code is described in detail, so that the reader can use this knowledge when solving their own problems. The book contains a large number of practical programming examples; some of them are included as additional information on the accompanying CD.
+The purpose of his book is to teach the reader how to build program logic and algorithms for various calculations. 
+Knowing how to program is not enough; you also need to know how to apply the knowledge you’ve gained in practice. 
+To achieve this, the logic behind the execution of each section of the code is described in detail, 
+so that the reader can use this knowledge when solving their own problems. 
+The book contains a large number of practical programming examples; some of them are included as additional information on the accompanying CD.
 If anyone is not interested in reading the book description.
 Continued,
 Author’s response from the email. 
