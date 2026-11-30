@@ -1,10 +1,10 @@
 program Test;
- //created by Gallamov Ruslan copyright ® 18.01.2020
+ //created by Gallamov Ruslan copyright В® 18.01.2020
 uses
   {FastMM4,}
   Windows,
   KOL,
-  _Hint,//Для всплывающих подсказок
+  _Hint,//Р”Р»СЏ РІСЃРїР»С‹РІР°СЋС‰РёС… РїРѕРґСЃРєР°Р·РѕРє
   Unit_Act in 'Unit_Act.pas',
   Unit_Params in 'Unit_Params.pas',
   Unit_PersonInfo in 'Unit_PersonInfo.pas',
@@ -13,39 +13,40 @@ uses
 {$R test.res}
 {$R StyleXP.RES}
 {$R ImageListFour.res}
-var  Form1_Main: PForm1;//Главная форма
+var  Form1_Main: PForm1;//Р“Р»Р°РІРЅР°СЏ С„РѕСЂРјР°
 
 //{$Include FastMM4Options.inc}
 //{$define FullDebugMode}
 //{$define LogMemoryLeakDetailToFile}
 
-//===Для подсказок ===
-hHint : HWND; // Хэндл для -> //Кнопка для Вызова 'Формы вывод результата теста'
-hHint1 : HWND; // Хэндл для -> //Кнопка 'Опции Контролов'
-hHint2 : HWND; // Хэндл для -> //Кнопка 'Следующий вопрос'
+//===Р”Р»СЏ РїРѕРґСЃРєР°Р·РѕРє ===
+hHint : HWND; // РҐСЌРЅРґР» РґР»СЏ -> //РљРЅРѕРїРєР° РґР»СЏ Р’С‹Р·РѕРІР° 'Р¤РѕСЂРјС‹ РІС‹РІРѕРґ СЂРµР·СѓР»СЊС‚Р°С‚Р° С‚РµСЃС‚Р°'
+hHint1 : HWND; // РҐСЌРЅРґР» РґР»СЏ -> //РљРЅРѕРїРєР° 'РћРїС†РёРё РљРѕРЅС‚СЂРѕР»РѕРІ'
+hHint2 : HWND; // РҐСЌРЅРґР» РґР»СЏ -> //РљРЅРѕРїРєР° 'РЎР»РµРґСѓСЋС‰РёР№ РІРѕРїСЂРѕСЃ'
 //====================
-{Метод формы изменние размера}
+{РњРµС‚РѕРґ С„РѕСЂРјС‹ РёР·РјРµРЅРЅРёРµ СЂР°Р·РјРµСЂР°}
 procedure formResize(Sender: PObj);
 begin
-
+ if form.Visible then
+                   begin
 QuestionCheckList.Height:=form.Height-184;
 NextButton.Top := form.ClientHeight - 26;
 NextButton.Left :=  form.ClientWidth - 98;
 
 OptBtn.Left:= form.ClientWidth - 32;//OptBtn left 693
-
+                    end else exit
 end;
 
-{Вызов главной формы}
+{Р’С‹Р·РѕРІ РіР»Р°РІРЅРѕР№ С„РѕСЂРјС‹}
 procedure NewForm1(var Result: PForm1; AParent: PControl);
 var
-I:integer;  //итератор для цикла размещения цветовой "строки состояния"
-P:integer;  //для позиционирования "элементов" цветовой "строки состояния"
+I:integer;  //РёС‚РµСЂР°С‚РѕСЂ РґР»СЏ С†РёРєР»Р° СЂР°Р·РјРµС‰РµРЅРёСЏ С†РІРµС‚РѕРІРѕР№ "СЃС‚СЂРѕРєРё СЃРѕСЃС‚РѕСЏРЅРёСЏ"
+P:integer;  //РґР»СЏ РїРѕР·РёС†РёРѕРЅРёСЂРѕРІР°РЅРёСЏ "СЌР»РµРјРµРЅС‚РѕРІ" С†РІРµС‚РѕРІРѕР№ "СЃС‚СЂРѕРєРё СЃРѕСЃС‚РѕСЏРЅРёСЏ"
 begin
  New(Result, Create);
  with Result^ do
  begin
-   Form := NewForm(AParent,'Программа тестирования');
+   Form := NewForm(AParent,'РџСЂРѕРіСЂР°РјРјР° С‚РµСЃС‚РёСЂРѕРІР°РЅРёСЏ');
    Form.Add2AutoFree(Result);
    Applet := Form;
    Form.SetClientSize( 725,494 ).CenterOnParent;
@@ -61,14 +62,14 @@ begin
      [ clFuchsia, Color2RGB( clBtnFace ) ] ), [ '', '', '', '-', '' ],
       [ 0, 1, 2, -2, 3 ] ).SetAlign ( caTop );
      Toolbar1.SetSize(0,30);
-    toolbar1.TBButtonEnabled[1 ]:=false;  //Отключение кнопки Запуска без
-                                          //открытия файла теста
+    toolbar1.TBButtonEnabled[1 ]:=false;  //РћС‚РєР»СЋС‡РµРЅРёРµ РєРЅРѕРїРєРё Р—Р°РїСѓСЃРєР° Р±РµР·
+                                          //РѕС‚РєСЂС‹С‚РёСЏ С„Р°Р№Р»Р° С‚РµСЃС‚Р°
     ToolbarSetTooltips( toolbar1,toolbar1.TBIndex2Item( 0 ),
-[ 'Открыть тест',
-  'Запустить тест',
-  'Параметры теста',
+[ 'РћС‚РєСЂС‹С‚СЊ С‚РµСЃС‚',
+  'Р—Р°РїСѓСЃС‚РёС‚СЊ С‚РµСЃС‚',
+  'РџР°СЂР°РјРµС‚СЂС‹ С‚РµСЃС‚Р°',
   '',
-  'Выход'
+  'Р’С‹С…РѕРґ'
 ] );
 
     LabelTE:= NewLabel( form, '00:00:00' ).autosize(true).SetPosition(120,8); //AutoSize(true).PlaceRight;
@@ -76,14 +77,14 @@ begin
     LabelTE.Font.Color:= clgreen;
     LabelTE.BringToFront;
     LabelTE.Visible:=False;
-    //Кнопка для Вызова 'Формы вывод результата теста'
-   // FormAnalizePointsBtn:=NewButton(Form, 'Форма вывод результата теста' ).PlaceDown.AutoSize(true);
+    //РљРЅРѕРїРєР° РґР»СЏ Р’С‹Р·РѕРІР° 'Р¤РѕСЂРјС‹ РІС‹РІРѕРґ СЂРµР·СѓР»СЊС‚Р°С‚Р° С‚РµСЃС‚Р°'
+   // FormAnalizePointsBtn:=NewButton(Form, 'Р¤РѕСЂРјР° РІС‹РІРѕРґ СЂРµР·СѓР»СЊС‚Р°С‚Р° С‚РµСЃС‚Р°' ).PlaceDown.AutoSize(true);
    // FormAnalizePointsBtn.Top:=35;
    // FormAnalizePointsBtn.OnClick:= TonEvent(MakeMethod(nil,@FormAnalizePoints_BtnClick));
    // FormAnalizePointsBtn.visible:= False;
    // hHint  := CreateHint (0, 0, '');
-   // Hint(hHint, FormAnalizePointsBtn,'Временная кнопка для вызова Формы'+#13+
-    //      ' -> "Вывод результата теста"');
+   // Hint(hHint, FormAnalizePointsBtn,'Р’СЂРµРјРµРЅРЅР°СЏ РєРЅРѕРїРєР° РґР»СЏ РІС‹Р·РѕРІР° Р¤РѕСЂРјС‹'+#13+
+    //      ' -> "Р’С‹РІРѕРґ СЂРµР·СѓР»СЊС‚Р°С‚Р° С‚РµСЃС‚Р°"');
 
 
     //form.Caption:= int2str(FormAnalizePointsBtn.Top);
@@ -100,7 +101,7 @@ begin
     OptBtn.OnClick:=TonEvent(MakeMethod(nil,@WinOptConrols_BtnClick));
 
     hHint1  := CreateHint (0, 0, '');
-    Hint(hHint, OptBtn,'Кнопка "Опции Контролов"');
+    Hint(hHint, OptBtn,'РљРЅРѕРїРєР° "РћРїС†РёРё РљРѕРЅС‚СЂРѕР»РѕРІ"');
 
     PB:=NewPaintbox(Form).SetClientSize(725,272).SetAlign ( caTop );
     //PB.BoundsRect:=MakeRect(0,10,300,210);
@@ -131,35 +132,35 @@ begin
     //QuestionCheckList.OnClick:=TonEvent(MakeMethod(nil,@QuestionCheckListClick));
     QuestionCheckList.OnMouseDown := TOnMouse(MakeMethod(nil, @QuestionCheckList_MouseDown));
 
-    NextButton := NewButton(Form, ' Дальше >>' ).SetPosition(424, 264 ).SetSize(86,25);//PlaceUnder
+    NextButton := NewButton(Form, ' Р”Р°Р»СЊС€Рµ >>' ).SetPosition(424, 264 ).SetSize(86,25);//PlaceUnder
     NextButton.Enabled:=false;
     NextButton.BringToFront;
     NextButton.OnClick:=TonEvent(MakeMethod(nil,@NextButtonClick));
 
     hHint2  := CreateHint (0, 0, '');
-    Hint(hHint2, NextButton,'Кнопка "Следующий вопрос"');
+    Hint(hHint2, NextButton,'РљРЅРѕРїРєР° "РЎР»РµРґСѓСЋС‰РёР№ РІРѕРїСЂРѕСЃ"');
 
 
-    ErrorsButton := NewButton(Form, 'Пройти ошибки теста').SetSize(166,25).SetPosition(354, 324 );//.PlaceDown;//.PlaceUnder;
+    ErrorsButton := NewButton(Form, 'РџСЂРѕР№С‚Рё РѕС€РёР±РєРё С‚РµСЃС‚Р°').SetSize(166,25).SetPosition(354, 324 );//.PlaceDown;//.PlaceUnder;
     ErrorsButton.BringToFront; //.centeronparent;
     ErrorsButton.Visible:= False;
     ErrorsButton.OnMouseDown := TOnMouse(MakeMethod(nil,@ErrorsButton_MouseDown));
 
     AddCommEditBox:= NewEditBox( form, [eomultiline,eoWantReturn,eoNoHScroll, eoNoVScroll] ).SetAlign(caBottom);//SetPosition( 68, 18).SetSize( 282,40);
     AddCommEditBox.SetClientSize(0,20);
-    AddCommEditBox.Text:= 'Мой комментарий к вопросу.';
+    AddCommEditBox.Text:= 'РњРѕР№ РєРѕРјРјРµРЅС‚Р°СЂРёР№ Рє РІРѕРїСЂРѕСЃСѓ.';
     AddCommEditBox.Font.Color:=clGray;
     AddCommEditBox.Color := clWindow;
     AddCommEditBox.Visible:= False;
     
     AddCommEditBox.OnMouseDown:= TOnMouse(MakeMethod(nil, @MouseDownClearText));
     AddCommEditBox.OnMouseLeave:=TonEvent(MakeMethod(nil,@EditBoxLeave));
-    if AddCommentOn then AddCommEditBox.visible:=true; //Если включен режим добавления комментария
+    if AddCommentOn then AddCommEditBox.visible:=true; //Р•СЃР»Рё РІРєР»СЋС‡РµРЅ СЂРµР¶РёРј РґРѕР±Р°РІР»РµРЅРёСЏ РєРѕРјРјРµРЅС‚Р°СЂРёСЏ
     if ShowWinInfo then WinInfoForm(nil,form);
     //FormUserInfo.Show;
 
-    //Colored_Controls;  //"тест размерности"
-    //область для работы
+    //Colored_Controls;  //"С‚РµСЃС‚ СЂР°Р·РјРµСЂРЅРѕСЃС‚Рё"
+    //РѕР±Р»Р°СЃС‚СЊ РґР»СЏ СЂР°Р±РѕС‚С‹
     Toolbar1.OnTBClick:=TonEvent(MakeMethod(nil,@DoWorkToolBar));
   //  Toolbar1.OnMouseDblClk:= TOnMouse(MakeMethod(nil,@Toolbar1MouseDblClk));
   //  toolbar1.TBButtonVisible[2]:=False;
@@ -169,5 +170,4 @@ begin
 Applet:=NewForm(Applet,'');
 NewForm1(Form1_Main, nil);
 Run(Applet);
- // Run(Form1.Form);
 end.
