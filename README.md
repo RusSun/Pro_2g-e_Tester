@@ -10,11 +10,13 @@ The editor is old (new), plus a tester for testing this editor. The author of th
 The purpose of his book is to teach the reader how to build program logic and algorithms for various calculations. Knowing how to program is not enough; you also need to know how to apply the knowledge you’ve gained in practice. To achieve this, the logic behind the execution of each section of the code is described in detail, so that the reader can use this knowledge when solving their own problems. The book contains a large number of practical programming examples; some of them are included as additional information on the accompanying CD.
 If anyone is not interested in reading the book description.
 Continued,
-Author’s response from the email. #------------------------------------------------------------------------------ Mikhail Flenov, September 21, 2021, 21:32 "Hello
+Author’s response from the email. 
+#------------------------------------------------------------------------------ Mikhail Flenov, September 21, 2021, 21:32 "Hello
 
 Thank you for your feedback. I haven’t imposed any licenses on the code, so you can use it without any problems, even without crediting me as the author.
 
-Good luck Mikhail Flenov #------------------------------------------------------------------------------
+Good luck Mikhail Flenov 
+#------------------------------------------------------------------------------
 
 September 21, 2026, 16:37. I wrote to the author again to ask him to post the modified code on GitHub. There was no response.
 
