@@ -37,14 +37,14 @@ based on the editor Michael Flenov (Михаил Фленов) <michael@flenov.i
 Changes I made
 
 Adjustable test settings
-: Show the question number in the tester’s header
+:# Show the question number in the tester’s header
 Statistics group
-:Add “Comment on the answer and record in statistics”
-:Add “Output the ‘question text’ to the statistics file”
-: Show “Show the personal data input window”
+:# Add “Comment on the answer and record in statistics”
+:# Add “Output the ‘question text’ to the statistics file”
+:# Show “Show the personal data input window”
 
-:Passing errors after the test ends.
-:Displaying “How many questions are left” until the test ends?
-:Displaying “Test completion time”
-: Adding “Show result chart”
+:#Passing errors after the test ends.
+:#Displaying “How many questions are left” until the test ends?
+:#Displaying “Test completion time”
+:# Adding “Show result chart”
 Show “Show statistics window after the test ends”
