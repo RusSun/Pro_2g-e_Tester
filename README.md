@@ -62,6 +62,6 @@ Show “Show statistics window after the test ends”
 
 #*-“Under the hood”
 
-The ability to save errors to new test and you will be able to combine these tests into a single test file
+The ability to save errors as a new test and you will be able to combine these tests into a single test file
 to practice and correct the errors that accumulate as you take different tests. 
 The opportunity to combine the tests exists right now. And that’s good.
