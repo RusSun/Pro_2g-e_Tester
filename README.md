@@ -65,3 +65,8 @@ Show “Show statistics window after the test ends”
 The ability to save errors as a new test and you will be able to combine these tests into a single test file
 to practice and correct the errors that accumulate as you take different tests. 
 The opportunity to combine the tests exists right now. And that’s good.
+
+What is the project useful for?
+
+"Everyone decides for themselves." - Everyone finds meaning on their own.
+Briefly# Tester: You can use previously created tests (and refine them during the testing process).
