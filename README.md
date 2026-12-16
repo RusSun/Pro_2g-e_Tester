@@ -65,6 +65,10 @@ Show “Show statistics window after the test ends”
 The ability to save errors as a new test and you will be able to combine these tests into a single test file
 to practice and correct the errors that accumulate as you take different tests. 
 The opportunity to combine the tests exists right now. And that’s good.
+#help
+You can get help via email at famrus@mail.ru. 
+My help - depends on what we’re talking about — it’s up to me to decide.
+I’ll do my best to help you. (within the scope of this topic)
 
 What is the project useful for?
 
