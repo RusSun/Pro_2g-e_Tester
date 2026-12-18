@@ -82,3 +82,5 @@ This project is a manual effort.
 "Everyone decides for themselves." - Everyone finds meaning on their own.
 
 Briefly# Tester: You can use previously created tests (and refine them during the testing process).
+
+https://github.com/RusSun/Ruslan/blob/main/README.md
